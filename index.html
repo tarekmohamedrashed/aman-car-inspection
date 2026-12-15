@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Set language and direction immediately before React loads to prevent FOUC
+      (function() {
+        try {
+          const savedLanguage = localStorage.getItem('language') || 'en';
+          const isRTL = savedLanguage === 'ar';
+          document.documentElement.lang = savedLanguage;
+          document.documentElement.dir = isRTL ? 'rtl' : 'ltr';
+        } catch (e) {
+          // Fallback if localStorage is not available
+          document.documentElement.lang = 'en';
+          document.documentElement.dir = 'ltr';
+        }
+      })();
+    </script>
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Aman Al Nukhba - Professional Car Inspection Service in UAE" />
+    <meta name="description" content="Professional car inspection service in UAE. Comprehensive 200-point pre-purchase vehicle inspections with AI-powered reports. Expert technicians, detailed analysis, and transparent results. Book your inspection today!" />
+    <meta name="keywords" content="car inspection UAE, pre-purchase inspection, vehicle inspection, car inspection Dubai, car inspection Sharjah, used car inspection, vehicle diagnostic, car inspection service, automotive inspection, car check UAE" />
+    <meta name="author" content="Aman Al Nukhba" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="theme-color" content="#16a34a" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://amanalnukhba.com/" />
+    <meta property="og:title" content="Aman Al Nukhba - Professional Car Inspection Service in UAE" />
+    <meta property="og:description" content="Professional car inspection service in UAE. Comprehensive 200-point pre-purchase vehicle inspections with AI-powered reports. Expert technicians, detailed analysis, and transparent results." />
+    <meta property="og:image" content="https://amanalnukhba.com/hero_banner.webp" />
+    <meta property="og:site_name" content="Aman Al Nukhba" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_AE" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://amanalnukhba.com/" />
+    <meta name="twitter:title" content="Aman Al Nukhba - Professional Car Inspection Service in UAE" />
+    <meta name="twitter:description" content="Professional car inspection service in UAE. Comprehensive 200-point pre-purchase vehicle inspections with AI-powered reports." />
+    <meta name="twitter:image" content="https://amanalnukhba.com/hero_banner.webp" />
+    
+    <!-- Additional Meta Tags -->
+    <meta name="geo.region" content="AE-SH" />
+    <meta name="geo.placename" content="Sharjah" />
+    <meta name="geo.position" content="25.3573;55.4033" />
+    <meta name="ICBM" content="25.3573, 55.4033" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://amanalnukhba.com/" />
+    
+    <!-- Language Alternates -->
+    <link rel="alternate" hreflang="en" href="https://amanalnukhba.com/" />
+    <link rel="alternate" hreflang="ar" href="https://amanalnukhba.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://amanalnukhba.com/" />
+    
+    <title>Aman Al Nukhba - Professional Car Inspection Service in UAE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
