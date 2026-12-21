@@ -2,6 +2,10 @@
 
 Bilingual (Arabic/English) marketing website for a car inspection service in the UAE, built with React, Vite and Tailwind CSS.
 
+**Live demo:** [aman-car-inspection.vercel.app](https://aman-car-inspection.vercel.app)
+
+> This is a portfolio demo copy and is hidden from search engines.
+
 ## Screenshots
 
 | English | Arabic (RTL) |
