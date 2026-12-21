@@ -1,103 +1,70 @@
-# Aman - مشروع React احترافي
+# Aman Al Nukhba | Car Inspection Website
 
-مشروع React احترافي مبني باستخدام Vite و Tailwind CSS مع هيكل منظم يتضمن navbar و footer و layout.
+Bilingual (Arabic/English) marketing website for a car inspection service in the UAE, built with React, Vite and Tailwind CSS.
 
-## 🚀 التقنيات المستخدمة
+## Screenshots
 
-- **React 18** - مكتبة JavaScript لبناء واجهات المستخدم
-- **Vite** - أداة بناء سريعة وحديثة
-- **Tailwind CSS** - إطار عمل CSS للتصميم السريع
-- **React Router** - للتوجيه بين الصفحات
-- **JSX** - صيغة JavaScript المدمجة مع HTML
+| English | Arabic (RTL) |
+|---|---|
+| ![Home (English)](screenshots/home-en.png) | ![Home (Arabic)](screenshots/home-ar.png) |
 
-## 📁 هيكل المشروع
+![Services](screenshots/services.png)
+
+## Features
+
+- Responsive layout for mobile, tablet and desktop
+- Arabic and English with a one-click language switch (RTL support)
+- Pages: Home, About Us, Services, Contact Us, Terms, and a custom 404 page
+- Per-page SEO metadata
+- Floating WhatsApp contact button and social media links
+- Optimized WebP images
+
+## Tech Stack
+
+- **UI:** React 18, React Router 6
+- **Build tool:** Vite 4
+- **Styling:** Tailwind CSS 3 (PostCSS, Autoprefixer)
+- **Code quality:** ESLint
+
+## Getting Started
+
+**Requirements:** Node.js 18 or newer.
+
+```bash
+git clone https://github.com/tarekmohamedrashed/aman-car-inspection.git
+cd aman-car-inspection
+npm install
+npm run dev
+```
+
+Open the local URL printed in the terminal.
+
+## Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production |
+| `npm run preview` | Preview the production build |
+| `npm run lint` | Run ESLint |
+
+## Project Structure
 
 ```
 src/
-├── components/
-│   └── Layout/
-│       ├── Layout.jsx      # مكون التخطيط الرئيسي
-│       ├── Navbar.jsx      # شريط التنقل
-│       └── Footer.jsx      # تذييل الصفحة
-├── pages/
-│   ├── Home.jsx           # الصفحة الرئيسية
-│   ├── About.jsx          # صفحة من نحن
-│   └── Contact.jsx        # صفحة اتصل بنا
-├── App.jsx                # المكون الرئيسي
-├── main.jsx              # نقطة الدخول
-└── index.css             # ملف CSS الرئيسي
+  components/   Reusable components (including SEO)
+  context/      Language context (Arabic / English)
+  locales/      Translation files (ar.json, en.json)
+  pages/        Home, About, Services, Contact, Terms, NotFound
+  utils/        SEO data
+public/         Static assets and images
 ```
 
-## 🛠️ التثبيت والتشغيل
+## Deployment
 
-1. **تثبيت التبعيات:**
-   ```bash
-   pnpm install
-   # أو
-   npm install
-   # أو
-   yarn install
-   ```
+Includes a `.htaccess` file in `public/` for Apache hosting.
 
-2. **تشغيل المشروع في وضع التطوير:**
-   ```bash
-   pnpm dev
-   # أو
-   npm run dev
-   # أو
-   yarn dev
-   ```
+## Author
 
-3. **بناء المشروع للإنتاج:**
-   ```bash
-   pnpm build
-   # أو
-   npm run build
-   # أو
-   yarn build
-   ```
-
-## ✨ المميزات
-
-- 🎨 تصميم عصري ومتجاوب
-- 🚀 أداء سريع مع Vite
-- 📱 متوافق مع جميع الأجهزة
-- 🧭 تنقل سهل بين الصفحات
-- 🎯 كود نظيف ومنظم
-- 🌐 دعم اللغة العربية (RTL)
-
-## 📄 الصفحات المتاحة
-
-- **الرئيسية** (`/`) - صفحة الترحيب والمميزات
-- **من نحن** (`/about`) - معلومات عن الفريق والرؤية
-- **اتصل بنا** (`/contact`) - نموذج التواصل ومعلومات الاتصال
-
-## 🎨 التخصيص
-
-يمكنك تخصيص الألوان والخطوط من خلال ملف `tailwind.config.js`:
-
-```javascript
-theme: {
-  extend: {
-    colors: {
-      primary: {
-        // ألوان مخصصة
-      }
-    }
-  }
-}
-```
-
-## 📝 التطوير
-
-- استخدم `pnpm dev` لتشغيل المشروع في وضع التطوير
-- استخدم `pnpm build` لبناء المشروع للإنتاج
-- استخدم `pnpm preview` لمعاينة المشروع المبني
-
-## 🤝 المساهمة
-
-نرحب بمساهماتكم! يرجى فتح issue أو pull request للمساهمة في تطوير المشروع.
-
-## 📄 الترخيص
-
-هذا المشروع مرخص تحت رخصة MIT.
+**Tarek Rashed**, Front-End Developer  
+[LinkedIn](https://www.linkedin.com/in/tarek-rashed-3258582aa/) · [GitHub](https://github.com/tarekmohamedrashed)
